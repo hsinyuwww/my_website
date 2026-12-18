@@ -12,23 +12,17 @@
 # =====================================================
 
 profile:
-  name: "[Your Name]"
-  headline: "Student @ [Your University]"
-  email: "your-email@gmail.com"
-  location: null
-  profileImage: "https://github.com/pm25.png"
+  name: "Hsin-Yu (Yvonne) Wen"
+  headline: "Student @  Northeastern University"
+  email: "cestyvwen@gmail.com"
+  location: Boston
+  profileImage: "https://github.com/hsinyuwww.png"
 
   links:
     - name: "LinkedIn"
-      url: "https://www.linkedin.com/in/[your-linkedin]"
+      url: "https://www.linkedin.com/in/hsin-yu-wen-b28897261/"
       icon:
         name: "FaLinkedin"
-        package: "react-icons/fa6"
-
-    - name: "Google Scholar"
-      url: "https://scholar.google.com/citations?user=[your-id]"
-      icon:
-        name: "FaGoogleScholar"
         package: "react-icons/fa6"
 
     - name: "Résumé"
@@ -38,122 +32,121 @@ profile:
         package: "react-icons/fa6"
 
     - name: "Github"
-      url: "https://github.com/[your-github]"
+      url: "https://github.com/hsinyuwww"
       icon:
         name: "FaGithub"
         package: "react-icons/fa6"
 
-    - name: "Facebook"
-      url: "https://www.facebook.com/[your-facebook]"
-      icon:
-        name: "FaSquareFacebook"
-        package: "react-icons/fa6"
+
 
   # you can use HTML syntax here (e.g. <br/>, <a>, <strong>, ...)
   biography: |
-    Hi! I'm <strong>[Your Name]</strong>, a <em>[Your Title]</em> passionate about <em>[field or topic]</em>. Currently, I work as <em>[current role]</em> at <em>[organization]</em>, where I <em>[briefly describe your work or mission]</em>. 
-    With a background in <em>[academic or professional background]</em>, I've developed strong interests in <em>[key interests or specialties]</em> and have contributed to projects like <i>[example project]</i> and <i>[another example]</i>, all focused on <em>[broader goal or impact]</em>.
+    Hi! I'm <strong>Hsin-Yu (Yvonne) Wen</strong>, a <em>Software Engineer</em> passionate about <em>building and shipping LLM-powered products</em>. Currently, I work as a <em>Software Engineering Intern</em> at <em>OOCC Career Platform</em>, where I <em>build centralized, searchable career tools and automated agentic ingestion pipelines for over 300 community members</em>. 
+    With a background in <em>Computer Science from Northeastern University</em> (alongside degrees in International Education from NYU and Marketing), I've developed strong interests in <em>tool-calling agents, retrieval-grounded pipelines, and full-stack product delivery</em> and have contributed to projects like <i>AI-Enhanced E-Commerce Platform</i> and <i>Agentic Study Assistant</i>, all focused on <em>turning complex workflows into reliable, user-friendly experiences</em>.
     <div class="my-2"></div>
-    Outside of work, I enjoy <em>[hobbies or personal interests]</em>, which inspire creativity and keep me energized. Thanks for visiting! Feel free to <a href="mailto:[your-email@example.com]" target="_blank" rel="noopener noreferrer">reach out</a> to connect.
+    Outside of work, I enjoy <em>spending time with my dog and traveling</em>, which inspire creativity and keep me energized. Thanks for visiting! Feel free to <a href="mailto:cestyvwen@gmail.com" target="_blank" rel="noopener noreferrer">reach out</a> to connect.
+
 
 # # =====================================================
 # # 🎓 Education Section
 # # =====================================================
 
 education:
-  - degree: "Ph.D. in [Field]"
-    school: "[University Name]"
-    years: "20XX - Present"
-    logo: "https://upload.wikimedia.org/wikipedia/en/a/a1/Arizona_State_University_seal.svg"
-
   - degree: "M.S. in Computer Science"
-    school: "National Taiwan University"
-    years: "2020 - 2022"
-    logo: "/images/ntu_logo.svg"
+    school: "Northeastern University"
+    years: "2023 - 2025"
+    logo: "/images/northeastern_logo.svg"
 
-  - degree: "B.S. in Computer Science"
-    school: "National Chengchi University"
-    years: "2018 - 2020"
-    logo: "/images/nccu_logo.svg"
+  - degree: "M.A. in International Education"
+    school: "New York University"
+    years: "2020 - 2021"
+    logo: "/images/New_York_University_Logo.svg"
+
+  - degree: "B.A. in Marketing"
+    school: "Wenzhou-Kean University"
+    years: "2017 - 2020"
+    logo: "/images/wku_logo.svg"
 
 # # =====================================================
 # # 💼 Work Experience Section
 # # =====================================================
 
 workExperience:
-  - title: "[Job Title]"
-    company: "[Company Name]"
-    years: "20XX - Present"
-    logo: "/images/nvidia_logo.webp"
+  - title: "Full-Stack Engineer"
+    company: "Senal"
+    years: "Present"
+    logo: "/images/senal_logo.svg"
 
   - title: "Software Engineering Intern"
-    company: "Google"
-    years: "Jul 2022 - Sep 2022"
-    logo: "/images/google_logo.svg"
+    company: "OOCC"
+    years: "Jan 2025 - Nov 2025"
+    logo: "/images/oocc_logo.svg"
 
-  - title: "Research Assistant"
-    company: "University of Illinois Urbana-Champaign"
-    years: "Jul 2019 - Sep 2019"
-    logo: "/images/uiuc_logo.png"
+  - title: "Product Manager Intern"
+    company: "ByteDance"
+    years: "Jul 2020 - Sep 2020"
+    logo: "/images/bytedance.svg"
 
 # # =====================================================
 # # 🎤 Presentations / Talks Section
 # # =====================================================
 
-talks:
-  - category: "Misc"
-    title: "[Your Talk Title Here]"
-    organization: "[Your Talk Location Here]"
-    date: "[Month Day, Year]"
-    link: "https://example.com/your-talk-link"
-    image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Example_image.svg"
+# talks:
+#   - category: "Misc"
+#     title: "[Your Talk Title Here]"
+#     organization: "[Your Talk Location Here]"
+#     date: "[Month Day, Year]"
+#     link: "https://example.com/your-talk-link"
+#     image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Example_image.svg"
 
-  - category: "Workshop"
-    title: "Deep Learning with Keras"
-    organization: "University of Illinois Urbana-Champaign (UIUC)"
-    date: "Sep 4, 2019"
-    link: null
-    image: "https://pm25.github.io/images/uiuc-workshop.webp"
+#   - category: "Workshop"
+#     title: "Deep Learning with Keras"
+#     organization: "University of Illinois Urbana-Champaign (UIUC)"
+#     date: "Sep 4, 2019"
+#     link: null
+#     image: "https://pm25.github.io/images/uiuc-workshop.webp"
 
-  - category: "Workshop"
-    title: "Practical Guide to PyTorch"
-    organization: "ABC University"
-    date: "Dec 5, 2022"
-    link: "https://example.com/workshop-talk"
-    image: null
+#   - category: "Workshop"
+#     title: "Practical Guide to PyTorch"
+#     organization: "ABC University"
+#     date: "Dec 5, 2022"
+#     link: "https://example.com/workshop-talk"
+#     image: null
 
 # # =====================================================
 # # 🛡️ Professional Services
 # # =====================================================
 
-services:
-  - category: "Misc"
-    role: "[Role]"
-    organization: "[Organization]"
-    date: "[Year]"
-    link: "https://example.com/workshop-talk"
-    image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Example_image.svg"
 
-  - category: "Research"
-    role: "Reviewer"
-    organization: "TPAMI 2024, NeurIPS 2025"
-    date: "2024-2025"
-    link: null
-    image: null
+# services:
+#   - category: "Misc"
+#     role: "[Role]"
+#     organization: "[Organization]"
+#     date: "[Year]"
+#     link: "https://example.com/workshop-talk"
+#     image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Example_image.svg"
 
-  - category: "Research"
-    role: "Program Committee Member"
-    organization: "CVPR 2022"
-    date: "2022"
-    link: null
-    image: null
+#   - category: "Research"
+#     role: "Reviewer"
+#     organization: "TPAMI 2024, NeurIPS 2025"
+#     date: "2024-2025"
+#     link: null
+#     image: null
 
-  - category: "Teaching"
-    role: "Teaching Assistant"
-    organization: "National Taiwan University - Data Structures & Algorithms"
-    date: "2021"
-    link: null
-    image: null
+#   - category: "Research"
+#     role: "Program Committee Member"
+#     organization: "CVPR 2022"
+#     date: "2022"
+#     link: null
+#     image: null
+
+#   - category: "Teaching"
+#     role: "Teaching Assistant"
+#     organization: "National Taiwan University - Data Structures & Algorithms"
+#     date: "2021"
+#     link: null
+#     image: null
+
 
 # # =====================================================
 # # 🛠️ Skills Section

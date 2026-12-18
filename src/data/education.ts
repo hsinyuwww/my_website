@@ -1,20 +1,20 @@
 export const education = [
   {
-    degree: `Ph.D. in [Field]`,
-    school: `[University Name]`,
-    years: `20XX - Present`,
-    logo: `https://upload.wikimedia.org/wikipedia/en/a/a1/Arizona_State_University_seal.svg`,
-  },
-  {
     degree: `M.S. in Computer Science`,
-    school: `National Taiwan University`,
-    years: `2020 - 2022`,
-    logo: `/showlit/images/ntu_logo.svg`,
+    school: `Northeastern University`,
+    years: `2023 - 2025`,
+    logo: `/my_website/images/northeastern_logo.svg`
   },
   {
-    degree: `B.S. in Computer Science`,
-    school: `National Chengchi University`,
-    years: `2018 - 2020`,
-    logo: `/showlit/images/nccu_logo.svg`,
+    degree: `M.A. in International Education`,
+    school: `New York University`,
+    years: `2020 - 2021`,
+    logo: `/my_website/images/New_York_University_Logo.svg`
   },
+  {
+    degree: `B.A. in Marketing`,
+    school: `Wenzhou-Kean University`,
+    years: `2017 - 2020`,
+    logo: `/my_website/images/wku_logo.svg`
+  }
 ];

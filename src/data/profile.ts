@@ -1,40 +1,30 @@
-import { FaLinkedin, FaGoogleScholar, FaRegIdBadge, FaGithub, FaSquareFacebook } from "react-icons/fa6";
+import { FaLinkedin, FaRegIdBadge, FaGithub } from "react-icons/fa6";
 
 export const profile = {
-  name: `[Your Name]`,
-  headline: `Student @ [Your University]`,
-  email: `your-email@gmail.com`,
-  location: null,
-  profileImage: `https://github.com/pm25.png`,
+  name: `Hsin-Yu (Yvonne) Wen`,
+  headline: `Student @  Northeastern University`,
+  email: `cestyvwen@gmail.com`,
+  location: `Boston`,
+  profileImage: `https://github.com/hsinyuwww.png`,
   links: [
     {
       name: `LinkedIn`,
-      url: `https://www.linkedin.com/in/[your-linkedin]`,
-      icon: FaLinkedin,
-    },
-    {
-      name: `Google Scholar`,
-      url: `https://scholar.google.com/citations?user=[your-id]`,
-      icon: FaGoogleScholar,
+      url: `https://www.linkedin.com/in/hsin-yu-wen-b28897261/`,
+      icon: FaLinkedin
     },
     {
       name: `Résumé`,
-      url: `/showlit/pdf/sample-resume.pdf`,
-      icon: FaRegIdBadge,
+      url: `/my_website/pdf/sample-resume.pdf`,
+      icon: FaRegIdBadge
     },
     {
       name: `Github`,
-      url: `https://github.com/[your-github]`,
-      icon: FaGithub,
-    },
-    {
-      name: `Facebook`,
-      url: `https://www.facebook.com/[your-facebook]`,
-      icon: FaSquareFacebook,
-    },
+      url: `https://github.com/hsinyuwww`,
+      icon: FaGithub
+    }
   ],
-  biography: `Hi! I'm <strong>[Your Name]</strong>, a <em>[Your Title]</em> passionate about <em>[field or topic]</em>. Currently, I work as <em>[current role]</em> at <em>[organization]</em>, where I <em>[briefly describe your work or mission]</em>. 
-With a background in <em>[academic or professional background]</em>, I've developed strong interests in <em>[key interests or specialties]</em> and have contributed to projects like <i>[example project]</i> and <i>[another example]</i>, all focused on <em>[broader goal or impact]</em>.
+  biography: `Hi! I'm <strong>Hsin-Yu (Yvonne) Wen</strong>, a <em>Software Engineer</em> passionate about <em>building and shipping LLM-powered products</em>. Currently, I work as a <em>Software Engineering Intern</em> at <em>OOCC Career Platform</em>, where I <em>build centralized, searchable career tools and automated agentic ingestion pipelines for over 300 community members</em>. 
+With a background in <em>Computer Science from Northeastern University</em> (alongside degrees in International Education from NYU and Marketing), I've developed strong interests in <em>tool-calling agents, retrieval-grounded pipelines, and full-stack product delivery</em> and have contributed to projects like <i>AI-Enhanced E-Commerce Platform</i> and <i>Agentic Study Assistant</i>, all focused on <em>turning complex workflows into reliable, user-friendly experiences</em>.
 <div class="my-2"></div>
-Outside of work, I enjoy <em>[hobbies or personal interests]</em>, which inspire creativity and keep me energized. Thanks for visiting! Feel free to <a href="mailto:[your-email@example.com]" target="_blank" rel="noopener noreferrer">reach out</a> to connect.`,
+Outside of work, I enjoy <em>spending time with my dog and traveling</em>, which inspire creativity and keep me energized. Thanks for visiting! Feel free to <a href="mailto:cestyvwen@gmail.com" target="_blank" rel="noopener noreferrer">reach out</a> to connect.`
 };

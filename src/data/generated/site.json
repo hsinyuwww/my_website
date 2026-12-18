@@ -1,8 +1,8 @@
 {
-  "name": "Showlit",
-  "repoUrl": "https://github.com/pm25/showlit",
-  "description": "A short description",
-  "author": "Your Name",
-  "repoName": "showlit",
-  "base": "/showlit/"
+  "name": "Hsin-Yu Wen",
+  "repoUrl": "https://github.com/hsinyuwww/my_website",
+  "description": "Personal website and portfolio",
+  "author": "Hsin-Yu Wen",
+  "repoName": "my_website",
+  "base": "/my_website/"
 }

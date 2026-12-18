@@ -15,9 +15,9 @@
 
 projects:
   items:
-    - id: "example-project" # name of your GitHub repository (from: github.com/<your-username>/<repo-name>)
-      displayName: "[Project Name]" # name that will be displayed on the website
-      previewImage: https://upload.wikimedia.org/wikipedia/commons/8/8f/Example_image.svg
+    - id: "Shop Mate" # name of your GitHub repository (from: github.com/<your-username>/<repo-name>)
+      displayName: "Shop Mate" # name that will be displayed on the website
+      previewImage: "/images/shop_mate.png"
       featured: true
 
     - id: "showlit"
